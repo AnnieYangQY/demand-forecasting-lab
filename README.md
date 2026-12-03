@@ -2,6 +2,12 @@
 
 A self-contained portfolio example of time-aware demand forecasting. It generates an entirely fictional weekly dataset and compares two transparent forecasting baselines using expanding-window backtests. It is a standalone educational exercise; the data, names, parameters and results are invented and do not represent any company or real business.
 
+## Interactive report
+
+Open [`index.html`](index.html) in a browser for an interactive case study with a demand chart, category selector, scenario slider, temporal backtest and event-cohort illustration. The report runs locally without a server or third-party libraries. All figures are generated from the fictional experiments; the scenarios are assumptions rather than prediction intervals.
+
+To regenerate the report data after changing the generators, run `python build_dashboard.py`.
+
 ## Approach
 
 1. Generate four years of weekly demand for three fictional categories, with arbitrary seasonality, trend and noise. The generator uses a fixed random seed for reproducibility.
